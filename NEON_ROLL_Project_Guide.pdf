@@ -1,0 +1,120 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 8 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Length 4032 >>
+stream
+q 0.025 0.04 0.085 rg 0 0 612 792 re f Q
+q 0.08 0.13 0.23 rg 36 699 540 76 re f Q
+q 0.25 0.88 0.82 rg 36 699 4 76 re f Q
+BT /F2 9 Tf 0.38 0.91 0.85 rg 1 0 0 1 56 754 Tm (RETRO ARCADE  /  PROJECT GUIDE) Tj ET
+BT /F2 25 Tf 0.96 0.98 1 rg 1 0 0 1 56 726 Tm (NEON ROLL) Tj ET
+BT /F1 9 Tf 0.70 0.78 0.90 rg 1 0 0 1 56 709 Tm (Neon arcade survival  |  Python + Pygame + optional STM32 controls) Tj ET
+q 0.055 0.085 0.15 rg 36 604 540 80 re f Q
+BT /F2 11 Tf 0.38 0.91 0.85 rg 1 0 0 1 52 665 Tm (THE IDEA) Tj ET
+BT /F1 9 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 647 Tm (Guide a glowing ball along a neon arcade course and dodge falling barriers.) Tj ET
+BT /F1 9 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 632 Tm (The ball stays at a fixed height and moves only left and right. Survive,) Tj ET
+BT /F1 9 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 617 Tm (avoid the obstacles, and beat your best score.) Tj ET
+q 0.055 0.085 0.15 rg 36 482 263 108 re f Q
+BT /F2 11 Tf 0.38 0.91 0.85 rg 1 0 0 1 52 571 Tm (TECH USED) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 551 Tm (Python 3.10+ runs the game and rules.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 536 Tm (Pygame draws the game, reads keys, plays) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 522 Tm (sound and runs the 60 FPS loop.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 508 Tm (PySerial is optional for USB serial input.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 494 Tm (Course graphics and sounds are generated.) Tj ET
+q 0.055 0.085 0.15 rg 313 482 263 108 re f Q
+BT /F2 11 Tf 0.95 0.72 0.34 rg 1 0 0 1 329 571 Tm (PLAY) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 329 551 Tm (Enter: start / retry   |   Arrows: steer) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 329 536 Tm (P or Esc: pause / resume   |   Q: quit) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 329 514 Tm (Keyboard is the default; no board needed.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 329 499 Tm (Best score is stored in best_score.txt.) Tj ET
+q 0.055 0.085 0.15 rg 36 282 540 185 re f Q
+BT /F2 11 Tf 0.38 0.91 0.85 rg 1 0 0 1 52 447 Tm (CONNECT AN STM32) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 428 Tm (1. Connect the board through a USB-TTL adapter; find its COM port in Device Manager.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 412 Tm (2. In settings.py set INPUT_MODE = "stm32" and SERIAL_PORT = "COM3" \(use your port\).) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 396 Tm (3. Install dependencies, then run py main.py. The board and PC must use the same COM port.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 380 Tm (Serial format: 9600 baud, 8 data bits, no parity, 1 stop bit \(8N1\).) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 364 Tm (Send newline-terminated messages: T:<roll>,<pitch>,<button> \(example: T:-125,80,0\).) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 348 Tm (Only roll controls movement: negative = left, positive = right. Pitch/button are ignored.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 332 Tm (Tune ROLL_DEAD_ZONE, ROLL_MAX_ANGLE and ROLL_SENSITIVITY in settings.py.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 316 Tm (Serial reading uses a background thread; a missing board will not freeze the game.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 298 Tm (Press C to request CAL. PC feedback: PING at start, LED3=1 on hit, LED6=1 at game over.) Tj ET
+q 0.055 0.085 0.15 rg 36 176 540 92 re f Q
+BT /F2 11 Tf 0.95 0.72 0.34 rg 1 0 0 1 52 248 Tm (START & TEST) Tj ET
+BT /F2 9 Tf 0.84 0.89 0.97 rg 1 0 0 1 52 227 Tm (Install:  py -m pip install -r requirements.txt) Tj ET
+BT /F2 9 Tf 0.84 0.89 0.97 rg 1 0 0 1 52 209 Tm (Launch:   py main.py) Tj ET
+BT /F2 9 Tf 0.84 0.89 0.97 rg 1 0 0 1 52 191 Tm (Tests:    py -m unittest discover -s tests) Tj ET
+BT /F1 8 Tf 0.65 0.74 0.87 rg 1 0 0 1 52 159 Tm (A detailed file-by-file map is on page 2 and in README.md.) Tj ET
+BT /F2 8 Tf 0.38 0.91 0.85 rg 1 0 0 1 36 44 Tm (NEON ROLL  /  KEYBOARD PLAY ANYTIME - STM32 CONTROL WHEN READY) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Length 3523 >>
+stream
+q 0.025 0.04 0.085 rg 0 0 612 792 re f Q
+q 0.08 0.13 0.23 rg 36 705 540 70 re f Q
+q 0.95 0.72 0.34 rg 36 705 4 70 re f Q
+BT /F2 9 Tf 0.95 0.72 0.34 rg 1 0 0 1 56 749 Tm (NEON ROLL  /  PROJECT FILES) Tj ET
+BT /F2 22 Tf 0.96 0.98 1 rg 1 0 0 1 56 721 Tm (What each file does) Tj ET
+q 0.055 0.085 0.15 rg 36 558 540 132 re f Q
+BT /F2 10 Tf 0.38 0.91 0.85 rg 1 0 0 1 52 671 Tm (PROJECT ROOT) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 651 Tm (main.py - starts Pygame and coordinates input, updates, drawing and shutdown.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 633 Tm (settings.py - screen, colors, input mode, COM port and roll-control settings.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 615 Tm (requirements.txt - lists Pygame and PySerial dependencies.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 597 Tm (README.md - install, play, STM32 setup and file-by-file explanations.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 579 Tm (NEON_ROLL_Project_Guide.pdf - printable game and hardware quick guide.) Tj ET
+q 0.055 0.085 0.15 rg 36 315 540 231 re f Q
+BT /F2 10 Tf 0.38 0.91 0.85 rg 1 0 0 1 52 527 Tm (game/  -  GAMEPLAY, GRAPHICS AND SOUND) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 507 Tm (ball.py - ball position, horizontal movement, screen limits, glow and invulnerability.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 487 Tm (obstacle.py - glowing barrier appearance, downward movement and collision checks.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 467 Tm (game_manager.py - game states, obstacle spawning, lives, score and best score.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 447 Tm (collision.py - checks collisions between the ball and obstacles.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 427 Tm (particle.py - particles used for collision explosions.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 407 Tm (background.py - full-screen, top-down road with moving lanes and neon edges.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 387 Tm (ui.py - score/lives display, menus, pause/game-over screens and serial status.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 367 Tm (audio.py - synthesizes launch, hit and game-over sound effects.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 347 Tm (__init__.py - marks game/ as a Python package.) Tj ET
+BT /F1 8.5 Tf 0.65 0.74 0.87 rg 1 0 0 1 52 327 Tm (These modules separate game rules from graphics, sound and the interface.) Tj ET
+q 0.055 0.085 0.15 rg 36 175 540 128 re f Q
+BT /F2 10 Tf 0.95 0.72 0.34 rg 1 0 0 1 52 284 Tm (HARDWARE, TESTS AND GENERATED FILES) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 264 Tm (hardware/serial_manager.py - threaded serial input, roll mapping and allowed commands.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 246 Tm (hardware/__init__.py - marks hardware/ as a Python package.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 226 Tm (tests/test_gameplay.py - fixed ball height, horizontal limits and collision invulnerability.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 208 Tm (tests/test_serial_manager.py - telemetry parsing, roll direction and dead zone.) Tj ET
+BT /F1 8.5 Tf 0.83 0.88 0.96 rg 1 0 0 1 52 190 Tm (tests/__init__.py - marks tests/ as a Python package.) Tj ET
+BT /F1 8.5 Tf 0.65 0.74 0.87 rg 1 0 0 1 52 164 Tm (best_score.txt is created when a new high score is saved; it is not needed to start.) Tj ET
+BT /F2 8 Tf 0.38 0.91 0.85 rg 1 0 0 1 36 44 Tm (NEON ROLL  /  FILE MAP) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000393 00000 n 
+0000000463 00000 n 
+0000000538 00000 n 
+0000004621 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8195
+%%EOF
